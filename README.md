@@ -24,7 +24,7 @@ Academic internship portfolio and documentation repository for my industry inter
 | Document | Description | Link |
 | :--- | :--- | :--- |
 | **Offer / Appointment Letter** | Official internship appointment letter (`Ref: CRC/HR/26102`) | [Offer-Letter.pdf](./Offer-Letter.pdf) |
-| **Completion Letter** | Official internship completion certificate / letter *(Pending upload)* | [Completion-Letter.pdf](./Completion-Letter.pdf) |
+| **Completion Letter** | Official internship completion certificate / letter | [Completion-Letter.pdf](./Completion-Letter.pdf) |
 | **Final Internship Report** | Comprehensive academic report consolidating LCA 1, LCA 2, and LCA 3 | [Final-Internship-Report.pdf](./Final-Internship-Report.pdf) |
 | **Internship Logbook** | Structured record of internship tasks, progress, and learning activities | [Himanshu-Raj-Prakash-Final-Logbook.pdf](./Himanshu-Raj-Prakash-Final-Logbook.pdf) |
 | **LCA 1 Presentation** | Foundational UI automation, POM setup, and Login/Employee modules | [PPT-LCA-1.pdf](./PPT-LCA-1.pdf) |
